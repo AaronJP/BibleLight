@@ -68,7 +68,7 @@
 ## ✉️ 联系方式
 
 **微信**：Aaron_JP  
-**邮箱**：Narcissus.lemon@gmail.com
+**邮箱**：Narcissus.lemon@gmail.com  
 **反馈建议**：若有其他常见格式无法解析的，欢迎您的反馈！
 
 ## 🔗 项目链接
